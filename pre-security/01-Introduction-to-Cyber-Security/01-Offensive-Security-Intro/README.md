@@ -20,6 +20,7 @@
 - What I learned:
 
 ## Key concepts (EN / ES)
+- Offensive security / seguridad ofensiva
 
 ## Tools and commands
 
