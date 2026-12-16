@@ -3,25 +3,27 @@
 - Link: https://tryhackme.com/room/offensivesecurityintro
 - Path: Pre Security
 - Module: Introduction to Cyber Security
-- Difficulty: Facil
-- Date: 15/12/26
-- Tools: Ninguna
+- Difficulty: Easy
+- Date: 2026-12-15
+- Tools: None
 
 ## Objective
-Hackea tu primera página web (legalmente en un entorno seguro) y experimenta el trabajo de un hacker ético.
+Hack your first website (legally, in a safe environment) and experience the work of an ethical hacker.
 
 ## Tasks
 
 ### Task 1:
 - What I did:
+- I was asked about:
 - What I learned:
   
 ### Task 2:
 - What I did:
+- I was asked about:
 - What I learned:
 
-## Key concepts (EN / ES)
-- Offensive security / seguridad ofensiva
+## Key concepts
+- Offensive security: testing systems, with permission, the way an attacker would, to find weaknesses.
 
 ## Tools and commands
 
